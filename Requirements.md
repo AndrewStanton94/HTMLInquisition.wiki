@@ -16,6 +16,7 @@ Each page will be represented by named collections and items
 Checking for issues:
 * Spacing, identify multiple spaces
 * Existence of inline styling
+* Formatting of numbers & currency
 
 ## Compare elements
 Pages elements should be compared against:
