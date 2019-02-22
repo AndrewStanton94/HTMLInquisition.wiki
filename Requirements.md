@@ -17,6 +17,7 @@ Checking for issues:
 * Spacing, identify multiple spaces
 * Existence of inline styling
 * Formatting of numbers & currency
+* Text that needs to be in brackets (could limit to particular locations)
 
 ## Compare elements
 Pages elements should be compared against:
