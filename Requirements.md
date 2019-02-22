@@ -47,3 +47,11 @@ This could be validated by:
 ## Navigation bar (on page navigation)
 * Check order of items in the list
 * Check there is a target item on the page
+
+# Consensus
+Find different versions of data items.
+Give quantities and where the instances are.
+
+* With hyphens
+* Brackets
+* Capitalisations
