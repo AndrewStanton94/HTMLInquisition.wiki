@@ -61,3 +61,5 @@ Hash the content and save that with the page representation. Store this and comp
 
 Would there page page changed metadata? In header?
 Date may be on page. Set up a way to capture that.
+
+Detect varieties of components.
