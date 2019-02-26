@@ -55,3 +55,9 @@ Give quantities and where the instances are.
 * With hyphens
 * Brackets
 * Capitalisations
+
+# Change detection
+Hash the content and save that with the page representation. Store this and compare with current version of the page.
+
+Would there page page changed metadata? In header?
+Date may be on page. Set up a way to capture that.
