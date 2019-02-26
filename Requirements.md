@@ -18,6 +18,7 @@ Checking for issues:
 * Existence of inline styling
 * Formatting of numbers & currency
 * Text that needs to be in brackets (could limit to particular locations)
+* Check the maths works (E.g. credits examples)
 
 ## Compare elements
 Pages elements should be compared against:
@@ -28,7 +29,7 @@ Pages elements should be compared against:
     * List of valid items
 
 The comparison options:
-* String matching
+* String matching (E.g.Consistent commas and brackets)
 * String contains
 * RegExp matching
 
